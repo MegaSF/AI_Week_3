@@ -2,6 +2,8 @@
 
 A browser-based memory game where you teach a friendly Kraken which coastal houses to smash. Built with vanilla JavaScript, Canvas 2D, and Web Audio API.
 
+This is for Spring into AI Challenge 2026.
+
 ## How to Play
 
 - **Watch the sequence** — The game highlights houses in order. Pay close attention!
