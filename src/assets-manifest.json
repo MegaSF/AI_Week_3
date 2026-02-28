@@ -1,0 +1,11 @@
+{
+  "kraken-idle": "/sprites/kraken-idle.png",
+  "kraken-smash": "/sprites/kraken-smash.png",
+  "house-wood": "/sprites/house-intact.png",
+  "house-stone": "/sprites/house-cracked.png",
+  "house-tower": "/sprites/house-smashed.png",
+  "ocean": "/tiles/ocean-bg.png",
+  "shore": "/tiles/sand-tile.png",
+  "btn-start": "/ui/btn-start.png",
+  "panel": "/ui/panel.png"
+}
